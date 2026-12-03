@@ -1,0 +1,10 @@
+sim_out/
+build/
+*.jou
+*.log
+*.bit
+A3-Saksham-Srivastava/
+*.zip
+.DS_Store
+nvc_*/
+work_*/
